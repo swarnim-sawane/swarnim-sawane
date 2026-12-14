@@ -1,36 +1,38 @@
-![Swarnim Sawane](icon/Designer.png)
+<a href="https://swarnim-sawane.vercel.app/"><img src="banner.svg" alt="Swarnim Sawane" width="100%"></a>
 
-<p align='center'>
-  <a href="https://www.cloudraft.io/olly"><img width="150" align='right' src="icon\Demo.png"></a>
+<p align="center">
+  <a href="https://swarnim-sawane.vercel.app/"><img src="icons/portfolio.svg" width="40" alt="Portfolio" title="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/swarnim-sawane/"><img src="icons/linkedin.svg" width="40" alt="LinkedIn" title="LinkedIn"></a>&nbsp;
+  <a href="https://medium.com/@swarnim.sawane"><img src="icons/medium.svg" width="40" alt="Medium" title="Medium"></a>&nbsp;
+  <a href="https://dev.to/swarnimsawane"><img src="icons/dev.svg" width="40" alt="DEV" title="DEV"></a>&nbsp;
+  <a href="https://youtube.com/@melodicious5698"><img src="icons/youtube.svg" width="40" alt="YouTube" title="YouTube"></a>&nbsp;
+  <a href="https://www.instagram.com/swarnim_sawane/"><img src="icons/instagram.svg" width="40" alt="Instagram" title="Instagram"></a>&nbsp;
+  <a href="mailto:swarnim.sawane@gmail.com"><img src="icons/email.svg" width="40" alt="Email" title="swarnim.sawane@gmail.com"></a>
 </p>
 
-<p align='center'>
-<a href="https://dev.to/swarnimsawane"><img height="30" src="icon\devto.png"></a>&nbsp;&nbsp;
-<a href="https://medium.com/@swarnim.sawane"><img height="30" src="icon\medium-logo.png"></a>&nbsp;&nbsp;
-<a href="https://www.instagram.com/swarnim_sawane/"><img height="30" src="https://github.com/WaylonWalker/WaylonWalker/blob/main/icon/instagram.jpg?raw=true"></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/swarnim-sawane/"><img height="30" src="https://github.com/WaylonWalker/WaylonWalker/blob/main/icon/linkedin.png?raw=true"></a>
-<a href="https://youtube.com/@melodicious5698"><img height="30" src="icon\youtube.png"></a>
-</p>
+Hey, I'm Swarnim 👋 I build AI tools, ship native apps, and make music when the code's done.
 
-Hey there 👋,
+### What I'm building
 
-I create blog posts and full stack products mainly about AI and data engineering.  I have a passion for learning and sharing my knowledge with others in a way that's as public as possible.  You can see a full list of what I am up to on [swarnim-sawane.com](https://swarnim-sawane.vercel.app/).  If you found value in something I have created, give me a shout out [@_SwarnimSawane](https://www.linkedin.com/in/swarnim-sawane/), and give some ♥ on [DEV.to/swarnimsawane](https://dev.to/swarnimsawane). I would love to see you join.
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://ahed.app/"><img src="cards/ahed.svg" alt="Ahed" width="100%"></a><br>Finishes your prompt from the conversation, so you press Tab instead of typing. Native Mac and Windows apps. <a href="https://ahed.app/">ahed.app</a></td>
+    <td width="33%" valign="top"><img src="cards/har.svg" alt="HAR Analyzer" width="100%"><br>Turns a customer's browser capture into a diagnosis. 1,000+ active users at Oracle, and 60% faster browser-failure analysis.</td>
+    <td width="33%" valign="top"><img src="cards/mavx.svg" alt="MAVX" width="100%"><br>Measures machine vibration from ordinary video with motion magnification and FFT. Won Smart India Hackathon 2023.</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://nilimasawane.com"><img src="cards/moon.svg" alt="Nakshatra" width="100%"></a><br>Consultation booking with live availability and Razorpay payments. <a href="https://nilimasawane.com">Site</a> · <a href="https://github.com/swarnim-sawane/nakshatra-booking">Code</a></td>
+    <td width="33%" valign="top"><a href="https://sunilsawane.com"><img src="cards/frame.svg" alt="Sunil A. Sawane gallery" width="100%"></a><br>An online gallery for my father's original pen, ink and colour artworks. <a href="https://sunilsawane.com">sunilsawane.com</a></td>
+    <td width="33%" valign="top"><img src="cards/protos.svg" alt="Prototypes" width="100%"><br><a href="https://github.com/swarnim-sawane/CodeCanvas">CodeCanvas</a>, a live architecture map for coding agents, and <a href="https://github.com/swarnim-sawane/AI-Screenshot-Extension">AI Screenshot</a>, a select-and-ask browser extension.</td>
+  </tr>
+</table>
 
-  ---
- 
- <p>
-  <img width="250" align='left' src="icon\hacktoberfest.png">
-</p>
- 
-### Building and Sharing Solutions 🔧✨
+### Toolkit
 
-I enjoy creating practical solutions that solve real problems using AI. Whether it’s writing clean code 🧑‍💻, or contributing to open-source projects 🌍, I focus on making things that are useful and easy to understand. I believe that sharing what I learn 📢 and building tools that others can benefit from is the best way to make a lasting impact 🌟.
+Python · TypeScript · Swift · C# · FastAPI · PostgreSQL · Redis · OCI · AWS · Docker · Kubernetes · LangGraph · LangChain · Qdrant · llama.cpp
 
- ---
+### Elsewhere
 
-### My Digital Garden 🌱
-
-I write blog posts, most of which you will find on [dev.to/swarnimsawane](https://dev.to/swarnimsawane), about things I am familiar with,things about AI, and what I am learning utilising **python** and **C++** over **data**.  
-
-Latest Blog 👉 : [Find it here](https://medium.com/@swarnim.sawane/content-moderation-using-ai-a977f4864465)
-
+- Writing: [Content Moderation using AI](https://medium.com/@swarnim.sawane/content-moderation-using-ai-a977f4864465)
+- Music: [Melodicious](https://youtube.com/@melodicious5698), original tracks I produced in FL Studio
+- Email: swarnim.sawane@gmail.com

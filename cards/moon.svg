@@ -1,0 +1,873 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest"><title id="t">Nakshatra</title>
+<style>
+.g{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:5.8px;font-weight:500;fill:#e7ebf3;text-anchor:middle;dominant-baseline:middle}
+.d{fill-opacity:.42}.v{fill:#8b7bff}.vl{fill:#cdc6ff}
+.a{animation:f 4.2s ease-in-out infinite}
+@keyframes f{0%,100%{fill:#e7ebf3}45%,55%{fill:#8b7bff}}
+.tw{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{0%,100%{fill:#8b7bff}50%{fill:#f1eeff}}
+.bl{animation:bl 1.1s steps(1) infinite}
+@keyframes bl{50%{fill-opacity:0}}
+.fl{fill:#e7ebf3;fill-opacity:.45;animation:fl 2.6s linear infinite}
+@keyframes fl{0%,100%{fill:#e7ebf3;fill-opacity:.45}8%{fill:#cdc6ff;fill-opacity:1}16%{fill:#8b7bff;fill-opacity:.8}24%{fill:#e7ebf3;fill-opacity:.45}}
+.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:32px;font-weight:700;fill:#e7ebf3;letter-spacing:-.5px}
+.s{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:17px;fill:#9aa3b5}
+@media (prefers-reduced-motion:reduce){.a,.tw,.bl,.fl{animation:none}}
+</style>
+<rect width="400" height="360" rx="12" fill="#05060a"/>
+<defs><pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><rect x="10" y="10" width="1.2" height="1.2" fill="#e7ebf3" fill-opacity=".08"/></pattern></defs>
+<rect width="400" height="360" rx="12" fill="url(#p)"/>
+<g class="g">
+<text x="234.2" y="48.2" class="tw" style="animation-delay:-0.43s">9</text>
+<text x="237.2" y="47.8" class="tw" style="animation-delay:-0.37s">4</text>
+<text x="239.6" y="47.8" class="tw" style="animation-delay:-1.46s">8</text>
+<text x="231.2" y="50.7" class="tw" style="animation-delay:-0.88s">4</text>
+<text x="233.8" y="51.3" class="tw" style="animation-delay:-0.19s">0</text>
+<text x="237.0" y="51.4" class="tw" style="animation-delay:-1.66s">4</text>
+<text x="239.9" y="51.2" class="tw" style="animation-delay:-0.11s">2</text>
+<text x="242.6" y="50.7" class="tw" style="animation-delay:-1.72s">9</text>
+<text x="231.0" y="54.2" class="tw" style="animation-delay:-2.03s">9</text>
+<text x="233.8" y="54.0" class="tw" style="animation-delay:-0.81s">0</text>
+<text x="237.2" y="54.3" class="tw" style="animation-delay:-0.99s">8</text>
+<text x="240.3" y="53.7" class="tw" style="animation-delay:-1.47s">5</text>
+<text x="243.1" y="54.0" class="tw" style="animation-delay:-1.93s">7</text>
+<text x="230.7" y="56.6" class="tw" style="animation-delay:-2.17s">9</text>
+<text x="234.3" y="56.9" class="tw" style="animation-delay:-0.16s">8</text>
+<text x="236.9" y="57.3" class="tw" style="animation-delay:-0.72s">3</text>
+<text x="240.2" y="57.0" class="tw" style="animation-delay:-1.96s">7</text>
+<text x="243.0" y="57.3" class="tw" style="animation-delay:-0.69s">7</text>
+<text x="233.8" y="60.1" class="tw" style="animation-delay:-1.27s">2</text>
+<text x="236.7" y="60.0" class="tw" style="animation-delay:-1.19s">4</text>
+<text x="239.8" y="60.2" class="tw" style="animation-delay:-0.13s">1</text>
+<text x="242.6" y="59.9">8</text>
+<text x="246.0" y="63.0">3</text>
+<text x="255.2" y="68.9">6</text>
+<text x="258.4" y="71.8" class="d">8</text>
+<text x="159.2" y="75.3" class="d">1</text>
+<text x="162.0" y="74.8">3</text>
+<text x="260.6" y="75.1">2</text>
+<text x="267.4" y="74.8" class="tw" style="animation-delay:-2.06s">0</text>
+<text x="270.2" y="75.2" class="tw" style="animation-delay:-1.53s">9</text>
+<text x="150.0" y="78.0" class="d">7</text>
+<text x="152.7" y="78.1">3</text>
+<text x="156.2" y="77.7">5</text>
+<text x="158.6" y="78.0">0</text>
+<text x="264.2" y="77.7" class="tw" style="animation-delay:-0.67s">9</text>
+<text x="266.7" y="78.0" class="tw" style="animation-delay:-1.36s">0</text>
+<text x="270.3" y="78.2" class="tw" style="animation-delay:-1.61s">2</text>
+<text x="273.1" y="77.7" class="tw" style="animation-delay:-0.44s">4</text>
+<text x="144.2" y="81.3">7</text>
+<text x="146.9" y="80.9">9</text>
+<text x="149.7" y="81.1">5</text>
+<text x="152.6" y="81.4">3</text>
+<text x="155.7" y="81.1">4</text>
+<text x="261.3" y="80.6" class="tw" style="animation-delay:-0.32s">4</text>
+<text x="263.7" y="81.3" class="tw" style="animation-delay:-2.17s">4</text>
+<text x="267.3" y="81.1" class="tw" style="animation-delay:-0.64s">5</text>
+<text x="270.0" y="81.2" class="tw" style="animation-delay:-0.46s">6</text>
+<text x="273.1" y="81.1" class="tw" style="animation-delay:-2.05s">3</text>
+<text x="276.1" y="81.0" class="tw" style="animation-delay:-1.88s">9</text>
+<text x="137.8" y="83.9">4</text>
+<text x="140.8" y="84.0" class="d">5</text>
+<text x="144.2" y="84.2" class="d">6</text>
+<text x="146.8" y="83.7">5</text>
+<text x="149.7" y="83.9">2</text>
+<text x="152.8" y="84.0">6</text>
+<text x="156.1" y="83.8">3</text>
+<text x="264.2" y="84.2" class="tw" style="animation-delay:-0.48s">0</text>
+<text x="267.2" y="84.1" class="tw" style="animation-delay:-1.57s">3</text>
+<text x="270.1" y="83.9" class="tw" style="animation-delay:-0.34s">1</text>
+<text x="273.2" y="83.9" class="tw" style="animation-delay:-1.39s">7</text>
+<text x="134.8" y="87.0">0</text>
+<text x="137.8" y="87.2">2</text>
+<text x="141.2" y="87.0">0</text>
+<text x="143.9" y="87.2">9</text>
+<text x="146.6" y="86.7" class="d">2</text>
+<text x="149.9" y="87.4">7</text>
+<text x="152.9" y="87.3">2</text>
+<text x="264.3" y="87.3" class="tw" style="animation-delay:-1.43s">8</text>
+<text x="266.6" y="87.2" class="tw" style="animation-delay:-1.48s">0</text>
+<text x="269.6" y="87.2" class="tw" style="animation-delay:-2.03s">4</text>
+<text x="272.9" y="87.4" class="tw" style="animation-delay:-2.11s">2</text>
+<text x="132.0" y="89.8">8</text>
+<text x="134.9" y="89.9" class="a" style="animation-delay:-3.00s">1</text>
+<text x="138.3" y="89.8">7</text>
+<text x="140.8" y="89.9" class="d">8</text>
+<text x="144.3" y="90.1">4</text>
+<text x="146.9" y="90.2">6</text>
+<text x="150.0" y="90.2">3</text>
+<text x="273.2" y="90.1">8</text>
+<text x="129.1" y="93.2">8</text>
+<text x="131.7" y="93.0">1</text>
+<text x="135.3" y="92.8">7</text>
+<text x="137.7" y="92.9">4</text>
+<text x="140.6" y="93.1">0</text>
+<text x="144.2" y="92.6">0</text>
+<text x="147.1" y="92.7">4</text>
+<text x="149.6" y="92.7">2</text>
+<text x="126.2" y="96.4">8</text>
+<text x="129.0" y="96.0">7</text>
+<text x="131.9" y="96.1">7</text>
+<text x="135.1" y="95.7">9</text>
+<text x="138.1" y="96.1">1</text>
+<text x="140.6" y="96.0">8</text>
+<text x="144.0" y="95.9">1</text>
+<text x="146.9" y="96.0">1</text>
+<text x="275.9" y="96.3" class="d">0</text>
+<text x="123.3" y="98.8">8</text>
+<text x="125.7" y="98.7">3</text>
+<text x="129.4" y="98.8">3</text>
+<text x="131.9" y="99.0">4</text>
+<text x="135.1" y="98.9" class="a" style="animation-delay:-0.08s">8</text>
+<text x="138.1" y="99.3" class="a" style="animation-delay:-0.13s">8</text>
+<text x="141.3" y="98.6">1</text>
+<text x="143.6" y="98.9" class="a" style="animation-delay:-0.85s">7</text>
+<text x="146.6" y="99.3">7</text>
+<text x="278.8" y="98.9" class="a" style="animation-delay:-2.52s">1</text>
+<text x="119.8" y="102.1" class="d">6</text>
+<text x="122.6" y="102.1" class="a" style="animation-delay:-0.34s">7</text>
+<text x="126.1" y="101.6">9</text>
+<text x="129.0" y="102.1" class="d">0</text>
+<text x="132.4" y="102.2">4</text>
+<text x="134.9" y="101.6">6</text>
+<text x="138.3" y="102.2">6</text>
+<text x="140.6" y="101.9">1</text>
+<text x="144.1" y="102.3">5</text>
+<text x="147.2" y="101.7">2</text>
+<text x="278.8" y="102.2">7</text>
+<text x="119.7" y="104.7" class="a" style="animation-delay:-1.08s">7</text>
+<text x="123.3" y="105.2">0</text>
+<text x="125.9" y="105.3">4</text>
+<text x="129.0" y="104.7" class="d">6</text>
+<text x="132.0" y="104.8">6</text>
+<text x="135.1" y="105.0" class="a" style="animation-delay:-1.38s">9</text>
+<text x="138.2" y="105.1">8</text>
+<text x="140.8" y="104.7">7</text>
+<text x="143.7" y="105.3">2</text>
+<text x="281.7" y="105.3">9</text>
+<text x="117.2" y="108.3">6</text>
+<text x="119.7" y="108.1">7</text>
+<text x="122.9" y="108.3">1</text>
+<text x="126.1" y="108.2">6</text>
+<text x="128.7" y="107.7" class="a" style="animation-delay:-1.46s">7</text>
+<text x="131.9" y="108.0">2</text>
+<text x="134.9" y="107.9">3</text>
+<text x="138.4" y="107.7">2</text>
+<text x="141.2" y="108.0">3</text>
+<text x="144.1" y="108.4" class="a" style="animation-delay:-2.25s">8</text>
+<text x="116.8" y="110.8">7</text>
+<text x="119.8" y="110.8">9</text>
+<text x="123.3" y="110.7">2</text>
+<text x="125.8" y="110.9">2</text>
+<text x="128.9" y="110.9">3</text>
+<text x="131.8" y="110.9" class="d">8</text>
+<text x="134.7" y="111.2">2</text>
+<text x="137.7" y="110.7" class="d">9</text>
+<text x="141.4" y="111.0">1</text>
+<text x="144.2" y="110.7">3</text>
+<text x="284.9" y="110.8">5</text>
+<text x="114.2" y="114.3" class="a" style="animation-delay:-3.23s">2</text>
+<text x="117.3" y="113.7">1</text>
+<text x="120.0" y="114.0">2</text>
+<text x="123.0" y="114.2">4</text>
+<text x="126.4" y="114.2" class="d">8</text>
+<text x="128.7" y="114.4">0</text>
+<text x="132.3" y="114.2" class="d">6</text>
+<text x="135.1" y="114.2">3</text>
+<text x="137.7" y="114.0">1</text>
+<text x="141.3" y="113.7">3</text>
+<text x="144.2" y="114.2">0</text>
+<text x="113.8" y="116.7" class="d">5</text>
+<text x="117.4" y="117.0">9</text>
+<text x="120.0" y="117.2">9</text>
+<text x="122.7" y="116.8">6</text>
+<text x="126.4" y="117.0">8</text>
+<text x="128.7" y="117.1">7</text>
+<text x="131.8" y="117.2" class="d">7</text>
+<text x="135.2" y="116.8">6</text>
+<text x="138.1" y="117.2">6</text>
+<text x="140.8" y="117.1">7</text>
+<text x="143.9" y="116.9">8</text>
+<text x="287.7" y="117.4" class="tw" style="animation-delay:-2.36s">3</text>
+<text x="291.0" y="117.0" class="tw" style="animation-delay:-1.74s">0</text>
+<text x="294.3" y="116.9" class="tw" style="animation-delay:-2.06s">0</text>
+<text x="110.7" y="120.3">6</text>
+<text x="114.2" y="120.4" class="a" style="animation-delay:-3.86s">5</text>
+<text x="116.8" y="120.0">4</text>
+<text x="120.4" y="120.0" class="d">3</text>
+<text x="122.8" y="120.4">1</text>
+<text x="126.0" y="120.3">3</text>
+<text x="129.1" y="120.4">2</text>
+<text x="132.1" y="119.8">3</text>
+<text x="134.7" y="120.2">2</text>
+<text x="137.9" y="120.3" class="a" style="animation-delay:-2.39s">9</text>
+<text x="141.2" y="120.3">4</text>
+<text x="144.1" y="119.6">7</text>
+<text x="285.2" y="120.0" class="tw" style="animation-delay:-1.07s">4</text>
+<text x="287.6" y="120.0" class="tw" style="animation-delay:-0.80s">4</text>
+<text x="291.0" y="120.3" class="tw" style="animation-delay:-2.18s">7</text>
+<text x="294.0" y="119.9" class="tw" style="animation-delay:-0.22s">4</text>
+<text x="297.3" y="120.0" class="tw" style="animation-delay:-0.96s">7</text>
+<text x="110.6" y="123.3">3</text>
+<text x="114.1" y="122.7">1</text>
+<text x="116.7" y="122.7" class="a" style="animation-delay:-0.93s">1</text>
+<text x="120.3" y="122.9">9</text>
+<text x="122.7" y="123.1">1</text>
+<text x="126.3" y="122.9">4</text>
+<text x="129.0" y="123.3">3</text>
+<text x="132.2" y="122.7">2</text>
+<text x="134.9" y="123.0">2</text>
+<text x="138.3" y="122.9">8</text>
+<text x="140.9" y="123.1" class="a" style="animation-delay:-2.20s">2</text>
+<text x="144.1" y="123.3">4</text>
+<text x="285.0" y="122.7" class="tw" style="animation-delay:-0.93s">6</text>
+<text x="288.1" y="123.1" class="tw" style="animation-delay:-2.22s">1</text>
+<text x="291.4" y="122.8" class="tw" style="animation-delay:-1.53s">4</text>
+<text x="293.9" y="122.7" class="tw" style="animation-delay:-0.90s">4</text>
+<text x="297.1" y="123.1" class="tw" style="animation-delay:-0.47s">9</text>
+<text x="111.4" y="126.4">4</text>
+<text x="113.6" y="126.1">8</text>
+<text x="116.6" y="126.1" class="a" style="animation-delay:-2.17s">4</text>
+<text x="120.2" y="126.0">8</text>
+<text x="123.1" y="126.1">1</text>
+<text x="126.1" y="126.2">1</text>
+<text x="129.2" y="126.0">5</text>
+<text x="132.1" y="126.4" class="d">3</text>
+<text x="135.1" y="125.9" class="d">9</text>
+<text x="137.7" y="125.7">9</text>
+<text x="141.1" y="126.3">0</text>
+<text x="144.1" y="126.0" class="a" style="animation-delay:-3.18s">5</text>
+<text x="285.3" y="125.7" class="tw" style="animation-delay:-0.79s">4</text>
+<text x="288.2" y="125.7" class="tw" style="animation-delay:-0.45s">9</text>
+<text x="291.3" y="125.6" class="tw" style="animation-delay:-0.15s">0</text>
+<text x="293.9" y="125.8" class="tw" style="animation-delay:-1.00s">9</text>
+<text x="297.2" y="125.8" class="tw" style="animation-delay:-1.44s">1</text>
+<text x="110.7" y="128.6">6</text>
+<text x="113.7" y="129.1">2</text>
+<text x="116.6" y="128.8">6</text>
+<text x="120.2" y="129.0">4</text>
+<text x="123.3" y="129.0">4</text>
+<text x="126.0" y="128.6">5</text>
+<text x="129.2" y="129.1">0</text>
+<text x="132.3" y="128.6">5</text>
+<text x="135.2" y="128.7" class="a" style="animation-delay:-0.09s">0</text>
+<text x="137.8" y="129.1">6</text>
+<text x="140.9" y="128.9">6</text>
+<text x="143.6" y="129.0">0</text>
+<text x="288.0" y="129.3" class="tw" style="animation-delay:-1.91s">2</text>
+<text x="291.0" y="129.1" class="tw" style="animation-delay:-1.72s">6</text>
+<text x="294.3" y="129.2" class="tw" style="animation-delay:-0.67s">4</text>
+<text x="111.1" y="131.8">7</text>
+<text x="114.3" y="132.2">7</text>
+<text x="117.2" y="131.9">4</text>
+<text x="120.2" y="131.7" class="d">5</text>
+<text x="123.0" y="132.4">7</text>
+<text x="126.3" y="131.9">9</text>
+<text x="128.7" y="132.2" class="d">8</text>
+<text x="131.6" y="132.1" class="d">6</text>
+<text x="135.0" y="132.0">6</text>
+<text x="137.7" y="131.7">5</text>
+<text x="141.2" y="131.8">2</text>
+<text x="143.8" y="132.4">2</text>
+<text x="285.2" y="131.8">8</text>
+<text x="108.0" y="135.3">0</text>
+<text x="111.2" y="134.8">0</text>
+<text x="114.3" y="135.2" class="a" style="animation-delay:-0.63s">3</text>
+<text x="116.7" y="135.2" class="d">9</text>
+<text x="120.0" y="135.1">0</text>
+<text x="123.2" y="135.4" class="d">8</text>
+<text x="126.2" y="135.2">3</text>
+<text x="129.3" y="135.2" class="d">2</text>
+<text x="132.0" y="135.1">4</text>
+<text x="135.1" y="134.8" class="d">5</text>
+<text x="137.9" y="135.2" class="a" style="animation-delay:-3.44s">0</text>
+<text x="141.2" y="135.0">3</text>
+<text x="144.3" y="135.0">1</text>
+<text x="281.9" y="134.8">1</text>
+<text x="107.6" y="138.4">0</text>
+<text x="110.7" y="137.8" class="d">5</text>
+<text x="114.0" y="137.6" class="a" style="animation-delay:-3.39s">5</text>
+<text x="117.1" y="137.7">5</text>
+<text x="120.2" y="137.9" class="d">1</text>
+<text x="123.3" y="138.1">2</text>
+<text x="125.6" y="138.0" class="d">3</text>
+<text x="128.9" y="138.1">2</text>
+<text x="132.3" y="137.9">1</text>
+<text x="135.0" y="138.3">1</text>
+<text x="138.1" y="137.6">0</text>
+<text x="141.2" y="138.0">6</text>
+<text x="143.7" y="138.4">7</text>
+<text x="279.4" y="137.8">9</text>
+<text x="107.9" y="141.3">7</text>
+<text x="111.2" y="141.1" class="d">9</text>
+<text x="113.9" y="141.2">6</text>
+<text x="116.6" y="141.3">6</text>
+<text x="119.8" y="140.7" class="a" style="animation-delay:-3.18s">1</text>
+<text x="123.3" y="141.3">9</text>
+<text x="125.9" y="140.9" class="d">1</text>
+<text x="128.6" y="141.0">5</text>
+<text x="131.9" y="140.6">5</text>
+<text x="134.9" y="140.9">5</text>
+<text x="138.0" y="141.2">9</text>
+<text x="141.2" y="141.0" class="a" style="animation-delay:-1.86s">8</text>
+<text x="144.1" y="140.7">6</text>
+<text x="147.3" y="141.3" class="d">1</text>
+<text x="108.4" y="143.7">7</text>
+<text x="110.9" y="144.2">7</text>
+<text x="114.4" y="143.8" class="a" style="animation-delay:-0.78s">7</text>
+<text x="117.1" y="144.0">2</text>
+<text x="120.2" y="144.0">3</text>
+<text x="122.6" y="143.6" class="a" style="animation-delay:-1.02s">9</text>
+<text x="126.1" y="143.8">5</text>
+<text x="129.0" y="143.9">1</text>
+<text x="131.8" y="143.7">6</text>
+<text x="135.0" y="143.8">7</text>
+<text x="137.9" y="144.0">4</text>
+<text x="141.2" y="143.8">4</text>
+<text x="144.1" y="143.9">2</text>
+<text x="147.3" y="143.7">7</text>
+<text x="276.4" y="143.8">2</text>
+<text x="108.4" y="147.2">0</text>
+<text x="111.3" y="147.2">5</text>
+<text x="114.1" y="147.1">7</text>
+<text x="117.2" y="146.8">6</text>
+<text x="120.3" y="147.0">0</text>
+<text x="122.9" y="147.2">5</text>
+<text x="126.0" y="147.2">2</text>
+<text x="129.0" y="147.1">8</text>
+<text x="132.0" y="146.7" class="d">7</text>
+<text x="135.0" y="146.9">1</text>
+<text x="138.3" y="146.8">8</text>
+<text x="141.3" y="146.7" class="d">8</text>
+<text x="143.9" y="146.8">9</text>
+<text x="146.7" y="147.2">5</text>
+<text x="149.8" y="146.7">9</text>
+<text x="273.3" y="146.9">4</text>
+<text x="111.1" y="150.3">0</text>
+<text x="113.8" y="150.1" class="a" style="animation-delay:-2.46s">1</text>
+<text x="117.3" y="150.1">5</text>
+<text x="120.1" y="150.0" class="d">7</text>
+<text x="123.0" y="150.2">5</text>
+<text x="125.6" y="149.7" class="a" style="animation-delay:-1.78s">7</text>
+<text x="128.7" y="150.2">1</text>
+<text x="131.8" y="150.0">0</text>
+<text x="135.2" y="149.7">2</text>
+<text x="138.1" y="149.7" class="d">5</text>
+<text x="141.2" y="149.8" class="a" style="animation-delay:-3.73s">4</text>
+<text x="144.0" y="150.0">2</text>
+<text x="146.8" y="150.3" class="d">5</text>
+<text x="150.1" y="150.1" class="a" style="animation-delay:-1.64s">9</text>
+<text x="270.4" y="150.0" class="d">0</text>
+<text x="111.4" y="153.1" class="a" style="animation-delay:-1.16s">6</text>
+<text x="114.3" y="153.0">4</text>
+<text x="116.7" y="152.8" class="d">0</text>
+<text x="120.1" y="153.0">2</text>
+<text x="122.6" y="152.9">0</text>
+<text x="125.8" y="152.7">4</text>
+<text x="129.1" y="153.2">1</text>
+<text x="132.4" y="153.4" class="a" style="animation-delay:-1.96s">4</text>
+<text x="134.7" y="153.1">0</text>
+<text x="138.3" y="153.1">5</text>
+<text x="141.0" y="153.1">6</text>
+<text x="143.9" y="153.3" class="a" style="animation-delay:-0.90s">0</text>
+<text x="146.6" y="152.7">7</text>
+<text x="149.9" y="152.6">7</text>
+<text x="153.3" y="153.0" class="d">5</text>
+<text x="261.0" y="152.7" class="tw" style="animation-delay:-1.03s">7</text>
+<text x="264.2" y="153.1" class="tw" style="animation-delay:-0.64s">6</text>
+<text x="267.0" y="153.1" class="tw" style="animation-delay:-0.84s">4</text>
+<text x="110.7" y="156.1">4</text>
+<text x="114.3" y="156.0">4</text>
+<text x="116.8" y="156.2" class="d">1</text>
+<text x="120.3" y="155.8">8</text>
+<text x="123.2" y="155.8">9</text>
+<text x="126.0" y="156.2" class="d">4</text>
+<text x="128.9" y="156.0" class="d">7</text>
+<text x="132.2" y="156.0">7</text>
+<text x="134.8" y="156.0">8</text>
+<text x="138.2" y="155.8">5</text>
+<text x="141.4" y="155.6">9</text>
+<text x="144.2" y="156.3" class="a" style="animation-delay:-1.06s">5</text>
+<text x="147.1" y="156.3">4</text>
+<text x="150.4" y="156.4">3</text>
+<text x="153.3" y="155.8">6</text>
+<text x="257.8" y="155.8" class="tw" style="animation-delay:-1.39s">6</text>
+<text x="260.7" y="155.7" class="tw" style="animation-delay:-0.01s">9</text>
+<text x="264.2" y="155.9" class="tw" style="animation-delay:-1.61s">5</text>
+<text x="266.7" y="155.7" class="tw" style="animation-delay:-0.19s">1</text>
+<text x="270.4" y="156.2" class="tw" style="animation-delay:-2.34s">0</text>
+<text x="111.3" y="159.4">6</text>
+<text x="114.4" y="158.8">9</text>
+<text x="116.8" y="159.1" class="a" style="animation-delay:-3.79s">5</text>
+<text x="120.4" y="158.9">5</text>
+<text x="123.2" y="159.3">7</text>
+<text x="126.2" y="159.3">6</text>
+<text x="129.2" y="158.9">3</text>
+<text x="132.0" y="159.0" class="d">7</text>
+<text x="135.1" y="159.2">7</text>
+<text x="138.2" y="159.2" class="a" style="animation-delay:-3.37s">3</text>
+<text x="140.9" y="159.0">3</text>
+<text x="143.9" y="158.9">8</text>
+<text x="146.9" y="158.8">8</text>
+<text x="150.1" y="159.3">0</text>
+<text x="152.7" y="159.3">7</text>
+<text x="156.2" y="159.1" class="d">1</text>
+<text x="258.1" y="158.6" class="tw" style="animation-delay:-1.26s">9</text>
+<text x="261.1" y="158.8" class="tw" style="animation-delay:-2.22s">8</text>
+<text x="263.8" y="158.7" class="tw" style="animation-delay:-1.48s">0</text>
+<text x="267.2" y="159.2" class="tw" style="animation-delay:-1.94s">6</text>
+<text x="270.1" y="158.6" class="tw" style="animation-delay:-0.88s">7</text>
+<text x="111.0" y="162.1">5</text>
+<text x="113.9" y="162.1">2</text>
+<text x="117.1" y="161.6">2</text>
+<text x="119.7" y="161.7">8</text>
+<text x="122.8" y="162.2">4</text>
+<text x="126.4" y="162.4" class="d">5</text>
+<text x="129.2" y="161.6">4</text>
+<text x="131.7" y="162.3">9</text>
+<text x="135.0" y="161.8" class="d">1</text>
+<text x="137.7" y="161.7">4</text>
+<text x="141.3" y="161.7" class="d">8</text>
+<text x="144.1" y="162.2">8</text>
+<text x="146.7" y="162.0">5</text>
+<text x="150.1" y="161.6">7</text>
+<text x="153.1" y="162.4">1</text>
+<text x="156.4" y="162.3">8</text>
+<text x="159.0" y="161.6">5</text>
+<text x="258.2" y="162.4" class="tw" style="animation-delay:-1.59s">3</text>
+<text x="261.2" y="162.3" class="tw" style="animation-delay:-2.17s">4</text>
+<text x="264.0" y="162.0" class="tw" style="animation-delay:-1.78s">2</text>
+<text x="267.2" y="161.7" class="tw" style="animation-delay:-1.09s">8</text>
+<text x="269.9" y="161.7" class="tw" style="animation-delay:-1.20s">2</text>
+<text x="113.7" y="164.7">0</text>
+<text x="116.8" y="164.9">3</text>
+<text x="119.9" y="164.9">4</text>
+<text x="122.7" y="165.3">8</text>
+<text x="125.8" y="165.0">5</text>
+<text x="128.8" y="165.3" class="d">7</text>
+<text x="131.8" y="164.9" class="d">0</text>
+<text x="134.8" y="165.4">3</text>
+<text x="138.2" y="165.2">9</text>
+<text x="141.0" y="165.3">2</text>
+<text x="143.8" y="164.8" class="d">8</text>
+<text x="146.8" y="165.2">6</text>
+<text x="150.0" y="165.0">6</text>
+<text x="152.8" y="165.1" class="d">4</text>
+<text x="156.2" y="165.0">6</text>
+<text x="158.9" y="164.9">2</text>
+<text x="162.3" y="165.0">7</text>
+<text x="261.3" y="165.1" class="tw" style="animation-delay:-0.49s">0</text>
+<text x="263.7" y="164.8" class="tw" style="animation-delay:-1.37s">7</text>
+<text x="267.1" y="165.3" class="tw" style="animation-delay:-0.14s">8</text>
+<text x="113.7" y="167.8">8</text>
+<text x="117.3" y="167.9">0</text>
+<text x="119.9" y="168.2">4</text>
+<text x="123.3" y="168.0" class="d">5</text>
+<text x="125.7" y="167.9">6</text>
+<text x="129.4" y="168.0">7</text>
+<text x="132.0" y="167.7">8</text>
+<text x="135.0" y="168.3">5</text>
+<text x="137.8" y="167.9">2</text>
+<text x="141.1" y="168.3">2</text>
+<text x="144.0" y="168.2">2</text>
+<text x="146.7" y="168.4">2</text>
+<text x="149.7" y="167.9">7</text>
+<text x="153.4" y="167.9">4</text>
+<text x="155.6" y="167.8">6</text>
+<text x="158.9" y="167.6" class="a" style="animation-delay:-3.36s">1</text>
+<text x="161.8" y="168.0">5</text>
+<text x="164.8" y="167.9">0</text>
+<text x="270.3" y="167.7">4</text>
+<text x="117.2" y="171.1">2</text>
+<text x="120.3" y="171.1">5</text>
+<text x="123.3" y="170.7">2</text>
+<text x="126.0" y="171.1">0</text>
+<text x="129.3" y="171.2">6</text>
+<text x="131.8" y="171.1">1</text>
+<text x="135.2" y="171.4" class="d">3</text>
+<text x="137.8" y="171.0">8</text>
+<text x="141.2" y="171.4" class="d">7</text>
+<text x="144.0" y="170.9">1</text>
+<text x="147.4" y="170.6">3</text>
+<text x="149.7" y="170.6">9</text>
+<text x="153.2" y="170.9">6</text>
+<text x="156.2" y="170.8" class="d">0</text>
+<text x="159.2" y="170.8">3</text>
+<text x="161.8" y="170.8" class="d">9</text>
+<text x="165.0" y="170.9">3</text>
+<text x="167.9" y="171.3" class="a" style="animation-delay:-2.50s">6</text>
+<text x="273.2" y="171.1">6</text>
+<text x="116.6" y="174.4">3</text>
+<text x="119.6" y="173.9">0</text>
+<text x="123.2" y="173.8">9</text>
+<text x="125.9" y="174.2" class="d">4</text>
+<text x="128.9" y="173.9" class="d">6</text>
+<text x="131.7" y="174.0">4</text>
+<text x="135.1" y="174.2">9</text>
+<text x="137.6" y="174.1" class="a" style="animation-delay:-0.54s">7</text>
+<text x="140.6" y="173.9">4</text>
+<text x="144.2" y="173.7">2</text>
+<text x="146.9" y="173.9">0</text>
+<text x="149.7" y="173.8">0</text>
+<text x="153.2" y="173.6">3</text>
+<text x="155.7" y="174.0">6</text>
+<text x="159.2" y="174.0">2</text>
+<text x="161.9" y="174.0">8</text>
+<text x="164.9" y="174.1">4</text>
+<text x="168.4" y="173.9">7</text>
+<text x="171.4" y="173.9" class="d">1</text>
+<text x="174.3" y="173.9">7</text>
+<text x="276.0" y="173.7">4</text>
+<text x="120.4" y="176.9">9</text>
+<text x="122.7" y="176.9">9</text>
+<text x="125.7" y="176.8">7</text>
+<text x="128.7" y="177.0">7</text>
+<text x="131.6" y="176.8" class="a" style="animation-delay:-1.11s">4</text>
+<text x="135.2" y="177.1">4</text>
+<text x="138.3" y="177.3">8</text>
+<text x="141.0" y="177.0">0</text>
+<text x="144.2" y="176.9">9</text>
+<text x="146.6" y="177.1">1</text>
+<text x="149.6" y="177.3">5</text>
+<text x="153.1" y="177.0" class="a" style="animation-delay:-3.08s">0</text>
+<text x="156.4" y="177.0">3</text>
+<text x="158.8" y="176.6">5</text>
+<text x="162.0" y="177.3">2</text>
+<text x="165.4" y="177.3" class="a" style="animation-delay:-3.59s">3</text>
+<text x="168.4" y="176.9" class="a" style="animation-delay:-3.79s">6</text>
+<text x="171.2" y="176.7">2</text>
+<text x="173.7" y="177.1" class="d">8</text>
+<text x="176.8" y="176.9">7</text>
+<text x="180.1" y="176.9">4</text>
+<text x="234.1" y="176.6">6</text>
+<text x="120.3" y="180.3" class="a" style="animation-delay:-1.10s">1</text>
+<text x="123.1" y="179.6" class="a" style="animation-delay:-1.50s">5</text>
+<text x="125.9" y="180.2">8</text>
+<text x="129.1" y="179.9">0</text>
+<text x="132.0" y="179.8" class="a" style="animation-delay:-2.27s">5</text>
+<text x="135.0" y="179.7">7</text>
+<text x="138.1" y="180.1">7</text>
+<text x="140.7" y="179.9">6</text>
+<text x="143.8" y="179.8">0</text>
+<text x="147.1" y="180.2">1</text>
+<text x="149.8" y="179.8" class="a" style="animation-delay:-4.15s">6</text>
+<text x="152.6" y="180.3">9</text>
+<text x="156.1" y="179.9">0</text>
+<text x="159.1" y="179.9">2</text>
+<text x="161.9" y="179.8" class="a" style="animation-delay:-2.05s">8</text>
+<text x="165.2" y="179.9">9</text>
+<text x="167.7" y="179.9">3</text>
+<text x="170.6" y="180.0">7</text>
+<text x="173.9" y="180.3" class="a" style="animation-delay:-0.77s">8</text>
+<text x="177.1" y="180.2" class="d">3</text>
+<text x="180.3" y="180.1">5</text>
+<text x="182.7" y="180.1" class="d">7</text>
+<text x="185.9" y="179.8">8</text>
+<text x="188.7" y="179.9" class="d">4</text>
+<text x="225.0" y="180.2">7</text>
+<text x="227.7" y="180.2">5</text>
+<text x="231.1" y="179.7" class="d">1</text>
+<text x="279.2" y="180.3">7</text>
+<text x="123.2" y="183.1" class="a" style="animation-delay:-1.67s">2</text>
+<text x="125.6" y="182.7">3</text>
+<text x="129.1" y="183.2">3</text>
+<text x="132.2" y="183.1" class="d">9</text>
+<text x="134.6" y="182.7">3</text>
+<text x="137.6" y="183.0">1</text>
+<text x="141.1" y="183.2">9</text>
+<text x="143.9" y="183.1">5</text>
+<text x="147.1" y="183.4">7</text>
+<text x="149.7" y="183.0">3</text>
+<text x="153.0" y="183.2">9</text>
+<text x="156.3" y="183.1" class="a" style="animation-delay:-2.51s">2</text>
+<text x="158.9" y="183.2">5</text>
+<text x="162.1" y="183.3">6</text>
+<text x="164.7" y="183.0">8</text>
+<text x="168.0" y="182.9">0</text>
+<text x="171.2" y="183.3">2</text>
+<text x="174.1" y="182.7" class="d">1</text>
+<text x="176.6" y="183.2">0</text>
+<text x="180.2" y="183.1">6</text>
+<text x="182.7" y="183.1">2</text>
+<text x="186.0" y="182.8">0</text>
+<text x="188.8" y="182.9">0</text>
+<text x="192.1" y="182.7">8</text>
+<text x="194.8" y="183.3">6</text>
+<text x="197.6" y="182.8">1</text>
+<text x="200.8" y="182.7">4</text>
+<text x="204.2" y="183.2">9</text>
+<text x="207.3" y="183.0">1</text>
+<text x="209.8" y="183.0">3</text>
+<text x="212.9" y="182.9">5</text>
+<text x="216.2" y="182.6" class="d">8</text>
+<text x="219.0" y="183.0">3</text>
+<text x="222.3" y="182.7">9</text>
+<text x="225.0" y="183.4">9</text>
+<text x="228.2" y="182.9">9</text>
+<text x="230.7" y="183.3">7</text>
+<text x="282.1" y="183.3">3</text>
+<text x="126.1" y="186.3">0</text>
+<text x="128.9" y="186.4">8</text>
+<text x="132.0" y="185.7">0</text>
+<text x="134.8" y="186.2" class="d">8</text>
+<text x="138.2" y="185.6">7</text>
+<text x="140.6" y="185.7">7</text>
+<text x="144.3" y="186.3" class="a" style="animation-delay:-2.95s">7</text>
+<text x="146.9" y="186.0">3</text>
+<text x="150.2" y="186.1">6</text>
+<text x="153.1" y="186.2">4</text>
+<text x="156.2" y="186.1">3</text>
+<text x="159.2" y="185.7">1</text>
+<text x="162.1" y="185.9">9</text>
+<text x="164.8" y="186.4">0</text>
+<text x="168.4" y="185.8">0</text>
+<text x="171.2" y="186.3">9</text>
+<text x="174.3" y="186.1" class="d">4</text>
+<text x="177.0" y="186.2">9</text>
+<text x="179.7" y="185.8">6</text>
+<text x="183.2" y="185.9">7</text>
+<text x="185.7" y="185.8">5</text>
+<text x="188.7" y="186.1">9</text>
+<text x="192.4" y="185.9">0</text>
+<text x="195.0" y="186.4">9</text>
+<text x="198.3" y="185.8" class="a" style="animation-delay:-0.69s">8</text>
+<text x="200.9" y="185.9">5</text>
+<text x="204.2" y="186.0" class="d">2</text>
+<text x="206.6" y="185.9">0</text>
+<text x="209.7" y="185.8">2</text>
+<text x="213.1" y="185.9" class="d">3</text>
+<text x="216.3" y="185.8">3</text>
+<text x="219.4" y="186.1">5</text>
+<text x="222.2" y="186.1">9</text>
+<text x="224.7" y="185.8" class="a" style="animation-delay:-2.94s">8</text>
+<text x="228.2" y="185.8" class="a" style="animation-delay:-0.34s">2</text>
+<text x="285.3" y="185.8" class="d">3</text>
+<text x="128.9" y="188.8">5</text>
+<text x="131.7" y="188.8">1</text>
+<text x="135.0" y="189.1">4</text>
+<text x="138.2" y="189.0">1</text>
+<text x="140.9" y="189.1">7</text>
+<text x="144.4" y="189.0">9</text>
+<text x="147.3" y="189.1">2</text>
+<text x="149.7" y="189.2">3</text>
+<text x="152.8" y="188.9" class="d">3</text>
+<text x="156.1" y="189.3" class="d">7</text>
+<text x="159.3" y="189.1">0</text>
+<text x="162.3" y="188.8">5</text>
+<text x="165.3" y="188.7">7</text>
+<text x="167.8" y="189.0">9</text>
+<text x="171.3" y="189.0" class="a" style="animation-delay:-0.94s">7</text>
+<text x="174.3" y="189.1" class="a" style="animation-delay:-2.56s">1</text>
+<text x="176.9" y="189.0" class="a" style="animation-delay:-3.53s">8</text>
+<text x="180.2" y="188.8">5</text>
+<text x="182.8" y="188.8">7</text>
+<text x="186.1" y="188.9">3</text>
+<text x="188.6" y="188.9">7</text>
+<text x="191.9" y="189.0">4</text>
+<text x="194.8" y="188.8" class="d">3</text>
+<text x="197.8" y="188.7">5</text>
+<text x="201.1" y="188.9">0</text>
+<text x="204.1" y="189.2">5</text>
+<text x="207.3" y="188.9">9</text>
+<text x="210.0" y="189.2">9</text>
+<text x="213.1" y="188.8">9</text>
+<text x="216.2" y="188.9">1</text>
+<text x="219.0" y="189.1">9</text>
+<text x="222.1" y="188.9">2</text>
+<text x="224.8" y="189.4">3</text>
+<text x="132.4" y="191.6">6</text>
+<text x="134.9" y="192.1" class="a" style="animation-delay:-1.83s">8</text>
+<text x="137.8" y="191.7">4</text>
+<text x="141.0" y="192.0">0</text>
+<text x="143.9" y="192.3">1</text>
+<text x="147.1" y="192.3">6</text>
+<text x="150.2" y="191.8" class="d">5</text>
+<text x="152.8" y="192.1" class="d">9</text>
+<text x="156.0" y="192.1">9</text>
+<text x="159.2" y="191.8">1</text>
+<text x="162.0" y="191.7">3</text>
+<text x="165.0" y="192.2">9</text>
+<text x="168.0" y="191.8">7</text>
+<text x="171.1" y="191.7" class="d">1</text>
+<text x="173.8" y="192.0" class="d">1</text>
+<text x="177.1" y="192.3">2</text>
+<text x="180.0" y="192.3" class="d">0</text>
+<text x="183.4" y="191.7">6</text>
+<text x="185.8" y="191.8">2</text>
+<text x="188.7" y="192.2">1</text>
+<text x="192.1" y="192.2">9</text>
+<text x="195.3" y="192.0">3</text>
+<text x="198.1" y="192.2" class="d">5</text>
+<text x="201.4" y="191.8">9</text>
+<text x="204.1" y="192.3" class="d">3</text>
+<text x="206.8" y="191.9" class="a" style="animation-delay:-1.42s">6</text>
+<text x="210.0" y="192.0">1</text>
+<text x="212.8" y="191.9">0</text>
+<text x="215.7" y="192.2">6</text>
+<text x="219.0" y="192.2">9</text>
+<text x="222.2" y="191.7" class="d">8</text>
+<text x="134.8" y="195.3">1</text>
+<text x="138.3" y="195.0">9</text>
+<text x="140.9" y="195.0" class="d">0</text>
+<text x="144.3" y="195.0" class="d">9</text>
+<text x="147.1" y="194.7" class="d">8</text>
+<text x="150.3" y="194.9" class="d">3</text>
+<text x="152.9" y="194.9">4</text>
+<text x="155.9" y="194.8">1</text>
+<text x="158.8" y="194.7" class="d">0</text>
+<text x="161.8" y="194.7">1</text>
+<text x="164.7" y="194.8" class="d">3</text>
+<text x="167.8" y="195.1" class="d">7</text>
+<text x="171.2" y="195.3">5</text>
+<text x="174.2" y="194.7">9</text>
+<text x="176.7" y="195.4">6</text>
+<text x="179.7" y="195.4">2</text>
+<text x="183.4" y="195.2">9</text>
+<text x="185.7" y="195.4">5</text>
+<text x="188.6" y="194.7">0</text>
+<text x="192.4" y="195.2" class="d">2</text>
+<text x="195.1" y="195.4">0</text>
+<text x="198.0" y="194.9" class="a" style="animation-delay:-0.31s">9</text>
+<text x="201.0" y="195.1">8</text>
+<text x="203.7" y="195.1">9</text>
+<text x="207.0" y="195.4">7</text>
+<text x="210.3" y="195.3">3</text>
+<text x="213.0" y="194.7">1</text>
+<text x="215.9" y="195.4">7</text>
+<text x="218.8" y="195.1">3</text>
+<text x="291.0" y="194.8" class="tw" style="animation-delay:-0.79s">1</text>
+<text x="293.8" y="194.9" class="tw" style="animation-delay:-1.32s">9</text>
+<text x="297.2" y="195.2" class="tw" style="animation-delay:-1.61s">4</text>
+<text x="300.0" y="195.0" class="tw" style="animation-delay:-1.05s">4</text>
+<text x="137.9" y="198.4">7</text>
+<text x="140.8" y="198.3">5</text>
+<text x="144.0" y="198.3">6</text>
+<text x="147.4" y="198.3" class="a" style="animation-delay:-2.59s">6</text>
+<text x="150.4" y="197.9" class="a" style="animation-delay:-2.17s">1</text>
+<text x="152.8" y="198.2">3</text>
+<text x="156.0" y="198.0">5</text>
+<text x="158.8" y="197.7">7</text>
+<text x="161.9" y="198.1" class="a" style="animation-delay:-2.12s">6</text>
+<text x="165.0" y="197.7">6</text>
+<text x="168.0" y="197.8">6</text>
+<text x="171.3" y="198.2">1</text>
+<text x="173.7" y="198.0">1</text>
+<text x="176.8" y="197.8">7</text>
+<text x="180.2" y="197.7" class="a" style="animation-delay:-3.68s">3</text>
+<text x="182.9" y="197.7">3</text>
+<text x="186.4" y="198.3">9</text>
+<text x="188.6" y="197.7">8</text>
+<text x="192.4" y="198.1" class="a" style="animation-delay:-2.10s">9</text>
+<text x="195.1" y="197.6" class="a" style="animation-delay:-0.33s">7</text>
+<text x="198.2" y="197.9">5</text>
+<text x="200.6" y="198.0">4</text>
+<text x="203.7" y="198.0">3</text>
+<text x="206.8" y="197.7">7</text>
+<text x="210.2" y="198.3">5</text>
+<text x="213.2" y="198.3">3</text>
+<text x="290.7" y="198.0" class="tw" style="animation-delay:-1.73s">3</text>
+<text x="294.0" y="198.3" class="tw" style="animation-delay:-1.38s">8</text>
+<text x="297.0" y="197.7" class="tw" style="animation-delay:-1.53s">0</text>
+<text x="300.0" y="198.0" class="tw" style="animation-delay:-0.21s">5</text>
+<text x="302.9" y="198.0" class="tw" style="animation-delay:-0.73s">5</text>
+<text x="144.1" y="201.0" class="a" style="animation-delay:-0.06s">3</text>
+<text x="147.0" y="201.1">9</text>
+<text x="149.6" y="201.1" class="a" style="animation-delay:-3.20s">2</text>
+<text x="153.3" y="201.1">7</text>
+<text x="156.4" y="201.0">1</text>
+<text x="158.8" y="201.1">1</text>
+<text x="162.3" y="200.6">5</text>
+<text x="164.9" y="201.2">4</text>
+<text x="168.2" y="201.4">0</text>
+<text x="170.8" y="201.1">1</text>
+<text x="173.9" y="200.8">4</text>
+<text x="177.0" y="201.2" class="d">0</text>
+<text x="179.8" y="200.7" class="d">9</text>
+<text x="182.7" y="200.8" class="a" style="animation-delay:-1.57s">2</text>
+<text x="186.1" y="200.9">9</text>
+<text x="188.6" y="201.2">4</text>
+<text x="192.0" y="200.7" class="d">4</text>
+<text x="194.8" y="201.1">0</text>
+<text x="198.2" y="201.3" class="a" style="animation-delay:-1.33s">9</text>
+<text x="201.0" y="200.8">3</text>
+<text x="203.6" y="201.2">1</text>
+<text x="207.3" y="201.0">9</text>
+<text x="210.3" y="201.1">5</text>
+<text x="290.8" y="201.0" class="tw" style="animation-delay:-2.19s">1</text>
+<text x="293.7" y="200.9" class="tw" style="animation-delay:-2.21s">8</text>
+<text x="297.3" y="201.3" class="tw" style="animation-delay:-2.08s">0</text>
+<text x="300.3" y="201.0" class="tw" style="animation-delay:-1.65s">6</text>
+<text x="302.8" y="201.2" class="tw" style="animation-delay:-1.35s">8</text>
+<text x="149.9" y="203.8">5</text>
+<text x="152.7" y="204.4">9</text>
+<text x="156.4" y="203.6">5</text>
+<text x="158.6" y="204.3">7</text>
+<text x="161.7" y="203.7">7</text>
+<text x="165.0" y="203.8">4</text>
+<text x="167.9" y="203.9">7</text>
+<text x="170.7" y="204.2">5</text>
+<text x="174.1" y="204.3">5</text>
+<text x="177.2" y="204.1">5</text>
+<text x="179.7" y="203.7">7</text>
+<text x="183.1" y="203.8">2</text>
+<text x="186.1" y="204.0">6</text>
+<text x="189.3" y="204.0">6</text>
+<text x="192.2" y="204.3">7</text>
+<text x="194.6" y="204.4" class="d">0</text>
+<text x="198.2" y="203.8">9</text>
+<text x="201.4" y="204.4">2</text>
+<text x="203.8" y="204.3">9</text>
+<text x="284.7" y="204.0">2</text>
+<text x="288.1" y="204.3" class="d">3</text>
+<text x="290.7" y="203.7" class="tw" style="animation-delay:-0.21s">9</text>
+<text x="293.8" y="203.7" class="tw" style="animation-delay:-1.37s">1</text>
+<text x="297.2" y="203.9" class="tw" style="animation-delay:-1.83s">7</text>
+<text x="300.2" y="203.8" class="tw" style="animation-delay:-1.54s">9</text>
+<text x="303.3" y="204.3" class="tw" style="animation-delay:-0.51s">3</text>
+<text x="158.7" y="206.9">6</text>
+<text x="161.8" y="206.6">5</text>
+<text x="164.8" y="207.0">3</text>
+<text x="167.7" y="207.0" class="d">0</text>
+<text x="171.3" y="206.6">1</text>
+<text x="173.8" y="207.3">4</text>
+<text x="176.9" y="207.2">5</text>
+<text x="180.1" y="206.8">9</text>
+<text x="182.8" y="207.1">4</text>
+<text x="186.4" y="207.1">8</text>
+<text x="188.8" y="207.4">1</text>
+<text x="191.7" y="207.3">6</text>
+<text x="195.3" y="206.8" class="d">3</text>
+<text x="278.7" y="207.0" class="d">1</text>
+<text x="294.0" y="207.3" class="tw" style="animation-delay:-1.50s">4</text>
+<text x="297.1" y="206.8" class="tw" style="animation-delay:-0.74s">3</text>
+<text x="299.9" y="207.3" class="tw" style="animation-delay:-0.54s">3</text>
+<text x="269.8" y="209.7" class="a" style="animation-delay:-1.14s">1</text>
+<text x="273.1" y="210.2">1</text>
+<text x="242.9" y="213.1" class="tw" style="animation-delay:-1.73s">0</text>
+<text x="246.3" y="213.0" class="tw" style="animation-delay:-1.65s">7</text>
+<text x="248.7" y="212.7" class="tw" style="animation-delay:-0.98s">6</text>
+<text x="260.8" y="212.7">8</text>
+<text x="264.3" y="212.7">2</text>
+<text x="240.0" y="215.9" class="tw" style="animation-delay:-0.31s">1</text>
+<text x="242.6" y="215.9" class="tw" style="animation-delay:-1.44s">6</text>
+<text x="246.4" y="215.8" class="tw" style="animation-delay:-0.49s">8</text>
+<text x="248.9" y="216.2" class="tw" style="animation-delay:-0.16s">8</text>
+<text x="251.8" y="216.4" class="tw" style="animation-delay:-0.36s">9</text>
+<text x="255.3" y="215.8">7</text>
+<text x="239.7" y="218.7" class="tw" style="animation-delay:-1.23s">9</text>
+<text x="242.7" y="219.4" class="tw" style="animation-delay:-0.68s">1</text>
+<text x="246.4" y="218.7" class="tw" style="animation-delay:-0.54s">7</text>
+<text x="248.8" y="218.8" class="tw" style="animation-delay:-2.39s">9</text>
+<text x="251.9" y="219.2" class="tw" style="animation-delay:-0.53s">1</text>
+<text x="240.4" y="222.1" class="tw" style="animation-delay:-1.78s">4</text>
+<text x="243.4" y="221.7" class="tw" style="animation-delay:-1.94s">0</text>
+<text x="245.7" y="221.6" class="tw" style="animation-delay:-2.27s">1</text>
+<text x="248.8" y="221.9" class="tw" style="animation-delay:-2.04s">7</text>
+<text x="252.3" y="222.1" class="tw" style="animation-delay:-1.73s">4</text>
+<text x="243.2" y="224.9" class="tw" style="animation-delay:-0.33s">3</text>
+<text x="246.1" y="224.7" class="tw" style="animation-delay:-1.30s">9</text>
+<text x="249.3" y="224.9" class="tw" style="animation-delay:-2.26s">4</text>
+</g>
+<text class="t" x="24" y="310">Nakshatra</text>
+<text class="s" x="24" y="340">booking site · live</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphYzk0MTQxNC0yMmVjLTQwN2ItOWNkMi1lMmE5MjUxNDE3NTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH4nUdwiqEFSuUWWbxnkmGAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMWU4MmI5ZC02ZjVkLTRiODUtYWMxNi04OGM0ZGM1NTc2ZTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDggymx5xiNVlMaBHeTYXAQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgguu557D6ubSXb+Bowf0ajP9F8T1mqxU4Pa7tI6JOsNYSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFpwR4J7ZQBN+MiFClOCys4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAdoR53RnfP1ykqsF22lEFPjVZmXy+9jH6kSArStb1GmZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZ5XZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFjOTQxNDE0LTIyZWMtNDA3Yi05Y2QyLWUyYTkyNTE0MTc1Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFhMWIxNmU0LTVlZWQtNGI3Mi04M2E3LTBiNTcwYWE3NTY5ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC67nnsPq5tJdv4GjB/RqM/0XxPWarFTg9ru0jok6w1hKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBbxtBv/8lzO+AI2kuo9RUO9v5Bdkv7KlBncUWCsdBOWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGEHcy75+B9JTUT/jBP1LKTCtKlG+a7Cmq0eAEyv07dh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNOEDTaDe6ojkXfjyNYEXxHjWoU5kJZacespBziIil+bda4cNY5zqP5yIuCvg2G+f0UhdYRFQG7b8wJol0Ed3EQ=</c2pa:manifest></metadata></svg>
